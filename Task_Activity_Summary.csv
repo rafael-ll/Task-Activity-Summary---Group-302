@@ -1,0 +1,350 @@
+subsystem,active_count,active_pct,p_active,variance_score
+Biosynthesis of g3m8masn,81,100.0,1.0,0.0
+Alanine degradation,81,100.0,1.0,0.0
+"NAD de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Oxidative phosphorylation (Complex II),81,100.0,1.0,0.0
+Conversion of leucine to acetyl-coA,81,100.0,1.0,0.0
+Oxidative phosphorylation via NADH-coenzyMAMe Q oxidoreductase (COMAMPLEX I),81,100.0,1.0,0.0
+"PAPS de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Conversion of glutamate to glutamine,81,100.0,1.0,0.0
+Conversion of carnosine to beta-alanine,81,100.0,1.0,0.0
+"Palmitate de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Conversion of GABA into succinate,81,100.0,1.0,0.0
+"Conversion of 1-phosphatidyl-1D-myo-inositol 4,5-bisphosphate to 1D-myo-inositol 1,4,5-trisphosphate",81,100.0,1.0,0.0
+"CoA de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Phenylalanine uptake,81,100.0,1.0,0.0
+Phosphatidyl-inositol to glucosaminyl-acylphosphatidylinositol,81,100.0,1.0,0.0
+Presence of the thioredoxin system through the thioredoxin reductase activity,81,100.0,1.0,0.0
+Histidine uptake,81,100.0,1.0,0.0
+"Biosynthesis of core4 (N-Acetyl-beta-D-glucosaminyl-1,6-(N-acetyl-beta-D-glucosaminyl-1,3)-N-acetyl-D-galactosaminyl-R)",81,100.0,1.0,0.0
+"Biosynthesis of core2 (beta-D-Galactosyl-1,3-(N-acetyl-beta-D-glucosaminyl-1,6)-N-acetyl-D-galactosaminyl-R)",81,100.0,1.0,0.0
+Biosynthesis of Tn_antigen (Glycoprotein N-acetyl-D-galactosamine),81,100.0,1.0,0.0
+Proline degradation,81,100.0,1.0,0.0
+"Pyridoxal-P de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Aspartate degradation,81,100.0,1.0,0.0
+"SAM de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+"Serine de novo synthesis (minimal substrates, minimal excretion)",81,100.0,1.0,0.0
+Serine degradation,81,100.0,1.0,0.0
+Anaerobic rephosphorylation of UTP,81,100.0,1.0,0.0
+Anaerobic rephosphorylation of GTP,81,100.0,1.0,0.0
+Anaerobic rephosphorylation of CTP,81,100.0,1.0,0.0
+Methionine uptake,81,100.0,1.0,0.0
+Malate to pyruvate conversion,81,100.0,1.0,0.0
+Degradation of n2m2nmasn,81,100.0,1.0,0.0
+Keratan sulfate degradation,81,100.0,1.0,0.0
+Isoleucine degradation,81,100.0,1.0,0.0
+Isoleucine uptake,81,100.0,1.0,0.0
+"Glycine de novo synthesis (minimal substrates, minimal excretion)",81,100.0,1.0,0.0
+Glycerol-3-phosphate synthesis,81,100.0,1.0,0.0
+Glutaminolysis (glutamine to lactate),81,100.0,1.0,0.0
+Glutamine degradation,81,100.0,1.0,0.0
+Keratan sulfate biosynthesis from N-glycan,81,100.0,1.0,0.0
+Glutamate degradation,81,100.0,1.0,0.0
+Keratan sulfate biosynthesis from O-glycan (core 2-linked),81,100.0,1.0,0.0
+Glucose to lactate conversion,81,100.0,1.0,0.0
+Glucosaminyl-acylphosphatidylinositoll to deacylated-glycophosphatidylinositol (GPI)-anchored protein,81,100.0,1.0,0.0
+Keratan sulfate biosynthesis from O-glycan (core 4-linked),81,100.0,1.0,0.0
+Krebs cycle NADH,81,100.0,1.0,0.0
+Degradation of s2l2fn2m2masn,81,100.0,1.0,0.0
+Gluconeogenesis from Glutamine,81,100.0,1.0,0.0
+Galactose degradation,81,100.0,1.0,0.0
+"GSH de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+GMP salvage from guanine,81,100.0,1.0,0.0
+"GDP-L-fucose de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Fructose degradation,81,100.0,1.0,0.0
+"Farnesyl-PP de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+"FAD de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Leucine degradation,81,100.0,1.0,0.0
+Leucine uptake,81,100.0,1.0,0.0
+Link between glyoxylate metabolism and pentose phosphate pathway (Xylulose to glycolate),81,100.0,1.0,0.0
+Lysine uptake,81,100.0,1.0,0.0
+Anaerobic rephosphorylation of ATP,81,100.0,1.0,0.0
+IMP salvage from hypoxanthine,81,100.0,1.0,0.0
+Synthesis of ubiquinone from tyrosine,81,100.0,1.0,0.0
+Synthesis of aspartate from glutamine,81,100.0,1.0,0.0
+Valine degradation,81,100.0,1.0,0.0
+AMP salvage from adenine,81,100.0,1.0,0.0
+Synthesis of methylglyoxal,81,100.0,1.0,0.0
+mevalonate synthesis,81,100.0,1.0,0.0
+Synthesis of alanine from glutamine,81,100.0,1.0,0.0
+Synthesis of fructose-6-phosphate from erythrose-4-phosphate (HMP shunt),81,100.0,1.0,0.0
+Tryptophan uptake,81,100.0,1.0,0.0
+Synthesis of phosphatidylinositol from inositol,81,100.0,1.0,0.0
+Synthesis of ornithine from glutamine,81,100.0,1.0,0.0
+Valine to succinyl-coA,81,100.0,1.0,0.0
+"UDP-glucose de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Valine uptake,81,100.0,1.0,0.0
+"UDP-galactose de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Synthesis of lactose,81,100.0,1.0,0.0
+Aerobic rephosphorylation of ATP from glucose,81,100.0,1.0,0.0
+"UDP-N-acetyl D-galactosamine de novo synthesis (minimal substrates, physiological excretion)",81,100.0,1.0,0.0
+Threonine uptake,81,100.0,1.0,0.0
+ADP salvage from Adenosine,81,100.0,1.0,0.0
+"Elaidate de novo synthesis (minimal substrates, physiological excretion)",80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Synthesis of proline from glutamine,80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Biosynthesis of m4mpdol_U,80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Conversion of glutamate to proline,80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Synthesis of ribose-5-phosphate,80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Synthesis of spermidine from ornithine,80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Conversion of lysine to L-Saccharopine,80,98.76543209876543,0.9876543209876543,0.01219326322206986
+"GDP-mannose de novo synthesis (minimal substrates, physiological excretion)",80,98.76543209876543,0.9876543209876543,0.01219326322206986
+"Arachidonate de novo synthesis (minimal substrates, physiological excretion)",80,98.76543209876543,0.9876543209876543,0.01219326322206986
+Conversion of glycine to pyruvate,79,97.53086419753086,0.9753086419753086,0.024081694863587865
+"Glucuronate de novo synthesis (minimal substrates, physiological excretion)",79,97.53086419753086,0.9753086419753086,0.024081694863587865
+"Creatine de novo synthesis (minimal substrates, physiological excretion + arginine)",79,97.53086419753086,0.9753086419753086,0.024081694863587865
+Glucuronate synthesis (via udp-glucose),79,97.53086419753086,0.9753086419753086,0.024081694863587865
+"THF de novo synthesis (minimal substrates, physiological excretion)",79,97.53086419753086,0.9753086419753086,0.024081694863587865
+"UDP-glucuronate de novo synthesis (minimal substrates, physiological excretion)",79,97.53086419753086,0.9753086419753086,0.024081694863587865
+Mannose degradation (to fructose-6-phosphate),79,97.53086419753086,0.9753086419753086,0.024081694863587865
+Inosine monophosphate synthesis (IMP),79,97.53086419753086,0.9753086419753086,0.024081694863587865
+Inositol as input for glucuronate-xylulose pathway,79,97.53086419753086,0.9753086419753086,0.024081694863587865
+"GTP de novo synthesis (minimal substrates, physiological excretion)",79,97.53086419753086,0.9753086419753086,0.024081694863587865
+Fructose to glucose conversion (via fructose-6-phosphate),78,96.29629629629629,0.9629629629629629,0.03566529492455423
+Synthesis of malonyl-coa,78,96.29629629629629,0.9629629629629629,0.03566529492455423
+Glycine degradation,78,96.29629629629629,0.9629629629629629,0.03566529492455423
+Synthesis of palmitoyl-CoA,78,96.29629629629629,0.9629629629629629,0.03566529492455423
+Cysteine degradation,78,96.29629629629629,0.9629629629629629,0.03566529492455423
+Beta-alanine to 3-oxopropanoate,78,96.29629629629629,0.9629629629629629,0.03566529492455423
+beta-Alanine degradation,77,95.06172839506173,0.9506172839506173,0.046944063404968754
+Asparagine degradation,77,95.06172839506173,0.9506172839506173,0.046944063404968754
+"Palmitolate de novo synthesis (minimal substrates, physiological excretion)",77,95.06172839506173,0.9506172839506173,0.046944063404968754
+"cis-vaccenic acid de novo synthesis (minimal substrates, physiological excretion)",77,95.06172839506173,0.9506172839506173,0.046944063404968754
+Synthesis of anthranilate from tryptophan,76,93.82716049382715,0.9382716049382716,0.05791800030483163
+Synthesis of N-formylanthranilate from tryptophan,76,93.82716049382715,0.9382716049382716,0.05791800030483163
+Synthesis of L-kynurenine from tryptophan,76,93.82716049382715,0.9382716049382716,0.05791800030483163
+ADP salvage from Hypoxanthine,76,93.82716049382715,0.9382716049382716,0.05791800030483163
+"CMP-N-acetylneuraminate de novo synthesis (minimal substrates, physiological excretion)",76,93.82716049382715,0.9382716049382716,0.05791800030483163
+Phenylalanine to phenylacetaldehyde,76,93.82716049382715,0.9382716049382716,0.05791800030483163
+Synthesis of kynate from tryptophan,76,93.82716049382715,0.9382716049382716,0.05791800030483163
+"N-Acetylglucosamine de novo synthesis (minimal substrates, physiological excretion)",75,92.5925925925926,0.9259259259259259,0.06858710562414266
+"dATP de novo synthesis (minimal substrates, physiological excretion)",74,91.35802469135803,0.9135802469135802,0.07895137936290204
+"UTP de novo synthesis (minimal substrates, physiological excretion)",73,90.12345679012346,0.9012345679012346,0.08901082152110958
+(R)-3-Hydroxybutanoate de novo synthesis,73,90.12345679012346,0.9012345679012346,0.08901082152110958
+"CTP de novo synthesis (minimal substrates, physiological excretion)",73,90.12345679012346,0.9012345679012346,0.08901082152110958
+Acetoacetate de novo synthesis,73,90.12345679012346,0.9012345679012346,0.08901082152110958
+"dTTP de novo synthesis (minimal substrates, physiological excretion)",71,87.65432098765432,0.8765432098765432,0.10821521109586953
+Ornithine degradation,71,87.65432098765432,0.8765432098765432,0.10821521109586953
+Lysine degradation,69,85.18518518518519,0.8518518518518519,0.1262002743484225
+Gluconeogenesis from pyruvate,69,85.18518518518519,0.8518518518518519,0.1262002743484225
+Gluconeogenesis from Lactate,68,83.9506172839506,0.8395061728395061,0.1347355586038714
+Oxidative decarboxylation,68,83.9506172839506,0.8395061728395061,0.1347355586038714
+Conversion of aspartate to arginine,68,83.9506172839506,0.8395061728395061,0.1347355586038714
+"Aspartate de novo synthesis (minimal substrates, minimal excretion)",67,82.71604938271605,0.8271604938271605,0.14296601127876848
+Synthesis of inositol,67,82.71604938271605,0.8271604938271605,0.14296601127876848
+Cholesterol synthesis,67,82.71604938271605,0.8271604938271605,0.14296601127876848
+"Proline de novo synthesis (minimal substrates, minimal excretion)",66,81.48148148148148,0.8148148148148148,0.15089163237311387
+Arginine degradation,66,81.48148148148148,0.8148148148148148,0.15089163237311387
+Gluconeogenesis from Alanine,66,81.48148148148148,0.8148148148148148,0.15089163237311387
+dTTP salvage from Thymine,55,67.90123456790124,0.6790123456790124,0.21795458009449778
+Storage of glucose in Glycogen,54,66.66666666666666,0.6666666666666666,0.22222222222222224
+"Myristic acid de novo synthesis (minimal substrates, physiological excretion)",49,60.49382716049383,0.6049382716049383,0.2389879591525682
+"Lauric acid de novo synthesis (minimal substrates, physiological excretion)",49,60.49382716049383,0.6049382716049383,0.2389879591525682
+"dGTP de novo synthesis (minimal substrates, physiological excretion)",49,60.49382716049383,0.6049382716049383,0.2389879591525682
+"Stearate de novo synthesis (minimal substrates, physiological excretion)",49,60.49382716049383,0.6049382716049383,0.2389879591525682
+Aerobic reduction of NAD+,49,60.49382716049383,0.6049382716049383,0.2389879591525682
+Aerobic reduction of NADP+,49,60.49382716049383,0.6049382716049383,0.2389879591525682
+Aerobic rephosphorylation of UTP,48,59.25925925925925,0.5925925925925926,0.24142661179698216
+Aerobic rephosphorylation of GTP,48,59.25925925925925,0.5925925925925926,0.24142661179698216
+Aerobic rephosphorylation of CTP,48,59.25925925925925,0.5925925925925926,0.24142661179698216
+"13Z,16Z-docosadienoic acid de novo synthesis (minimal substrates, physiological excretion)",47,58.0246913580247,0.5802469135802469,0.2435604328608444
+"11Z,14Z,17Z-eicosatrienoic acid de novo synthesis (minimal substrates, physiological excretion)",47,58.0246913580247,0.5802469135802469,0.2435604328608444
+"13,16,19-docosatrienoic acid de novo synthesis (minimal substrates, physiological excretion)",47,58.0246913580247,0.5802469135802469,0.2435604328608444
+"dCTP de novo synthesis (minimal substrates, physiological excretion)",47,58.0246913580247,0.5802469135802469,0.2435604328608444
+"11Z,14Z-eicosadienoic acid de novo synthesis (minimal substrates, physiological excretion)",47,58.0246913580247,0.5802469135802469,0.2435604328608444
+"Oleate de novo synthesis (minimal substrates, physiological excretion)",45,55.55555555555556,0.5555555555555556,0.24691358024691357
+"Behenic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"Cerotic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"7-palmitoleic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"Nervonic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"Ximenic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"Lignocerate de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"Eicosanoate de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"cis-gondoic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"cis-erucic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+"13Z-octadecenoic acid de novo synthesis (minimal substrates, physiological excretion)",44,54.32098765432099,0.5432098765432098,0.24813290656912057
+Linolenate (complete oxidation),43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Ubiquinol-to-ATP,43,53.086419753086425,0.5308641975308642,0.2490474013107758
+gamma-Linolenate (complete oxidation),43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Ubiquinol-to-proton,43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Linoleate (complete oxidation),43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"omega-3-Arachidonic acid de novo synthesis (minimal substrates, physiological excretion)",43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"DPA de novo synthesis (minimal substrates, physiological excretion)",43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"DHA de novo synthesis (minimal substrates, physiological excretion)",43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Arachidonate (complete oxidation),43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"Ethanol import and degradation (minimal substrates, minimalexcretion)",43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"Dihomo-gamma-linolenate de novo synthesis (minimal substrates, physiological excretion)",43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Aerobic rephosphorylation of ATP from a fatty acid,43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Adrenic acid (complete oxidation),43,53.086419753086425,0.5308641975308642,0.2490474013107758
+Dihomo-gamma-linolenate (complete oxidation),43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"EPA de novo synthesis (minimal substrates, physiological excretion)",43,53.086419753086425,0.5308641975308642,0.2490474013107758
+"7Z-tetradecenoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"9Z,12Z,15Z,18Z-TTA de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"cis-cetoleic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"9Z,12Z,15Z,18Z,21Z-TPA de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"Physeteric acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"9-Eicosenoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"13Z-Eicosenoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"12,15,18,21-tetracosatetraenoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"Adrenic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"Stearidonic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"10,13,16-docosatriynoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"7Z-octadecenoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"10,13,16,19-docosatetraenoic acid de novo synthesis (minimal substrates, physiological excretion)",42,51.85185185185185,0.5185185185185185,0.2496570644718793
+"6Z,9Z,12Z,15Z,18Z,21Z-THA de novo synthesis (minimal substrates, physiological excretion)",41,50.617283950617285,0.5061728395061729,0.24996189605243102
+Synthesis of thromboxane from arachidonate,40,49.382716049382715,0.49382716049382713,0.24996189605243102
+"8,11-Eicosadienoic acid de novo synthesis (minimal substrates, physiological excretion)",40,49.382716049382715,0.49382716049382713,0.24996189605243102
+"6Z,9Z-octadecadienoic acid de novo synthesis (minimal substrates, physiological excretion)",40,49.382716049382715,0.49382716049382713,0.24996189605243102
+"9E-tetradecenoic acid de novo synthesis (minimal substrates, physiological excretion)",40,49.382716049382715,0.49382716049382713,0.24996189605243102
+"Mead acid de novo synthesis (minimal substrates, physiological excretion)",40,49.382716049382715,0.49382716049382713,0.24996189605243102
+Conversion of asparate to asparagine,39,48.148148148148145,0.48148148148148145,0.24965706447187933
+Synthesis of nitric oxide from arginine,36,44.44444444444444,0.4444444444444444,0.24691358024691357
+Nonadecylic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+DHA (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+7Z-tetradecenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Oleate (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+9E-tetradecenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"8,11-Eicosadienoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+9-Eicosenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+9-heptadecylenic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"9Z,12Z,15Z,18Z-TTA (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Palmitate (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Palmitolate (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Pentadecylic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Stearidonic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Behenic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+7Z-octadecenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Stearate (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+DPA (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+cis-cetoleic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+omega-3-Arachidonic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"10,13,16-docosatriynoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"10,13,16,19-docosatetraenoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Henicosanoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+10Z-heptadecenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"11Z,14Z,17Z-eicosatrienoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"11Z,14Z-eicosadienoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"12,15,18,21-tetracosatetraenoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+cis-vaccenic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+cis-gondoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"13,16,19-docosatrienoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+cis-erucic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Myristic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Physeteric acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Elaidate (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"13Z,16Z-docosadienoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Eicosanoate (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+EPA (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+13Z-Eicosenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+13Z-octadecenoic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"4Z,7Z,10Z,13Z,16Z-DPA (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Margaric acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+"6Z,9Z-octadecadienoic acid (complete oxidation)",35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Mead acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+7-palmitoleic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Tridecylic acid (complete oxidation),35,43.20987654320987,0.43209876543209874,0.24538942234415487
+Gluconeogenesis from Lactate and optionally fatty acid,34,41.9753086419753,0.41975308641975306,0.2435604328608444
+"4Z,7Z,10Z,13Z,16Z-DPA de novo synthesis (minimal substrates, physiological excretion)",34,41.9753086419753,0.41975308641975306,0.2435604328608444
+Release of glucose from Glycogen,34,41.9753086419753,0.41975308641975306,0.2435604328608444
+Lauric acid (complete oxidation),34,41.9753086419753,0.41975308641975306,0.2435604328608444
+Hydroxymethylglutaryl-CoA synthesis,33,40.74074074074074,0.4074074074074074,0.24142661179698213
+Tyrosine to acetoacetate and fumarate,32,39.50617283950617,0.3950617283950617,0.2389879591525682
+"Taurochenodeoxycholate de novo synthesis and excretion (minimal substrates, physiological excretion)",32,39.50617283950617,0.3950617283950617,0.2389879591525682
+Gluconeogenesis from Glycerol and optionally fatty acid,32,39.50617283950617,0.3950617283950617,0.2389879591525682
+Tyrosine degradation,32,39.50617283950617,0.3950617283950617,0.2389879591525682
+"Homocysteine de novo synthesis (minimal substrates with AA, minimal excretion)",30,37.03703703703704,0.37037037037037035,0.23319615912208505
+"NADP de novo synthesis (minimal substrates, physiological excretion)",30,37.03703703703704,0.37037037037037035,0.23319615912208505
+Synthesis of arginine from glutamine,30,37.03703703703704,0.37037037037037035,0.23319615912208505
+"ATP de novo synthesis (minimal substrates, physiological excretion)",30,37.03703703703704,0.37037037037037035,0.23319615912208505
+Synthesis of taurine from cysteine,29,35.80246913580247,0.35802469135802467,0.22984301173601582
+Conversion of histidine to histamine,28,34.5679012345679,0.345679012345679,0.22618503276939492
+"Arginine de novo synthesis (minimal substrates, minimal excretion)",28,34.5679012345679,0.345679012345679,0.22618503276939492
+Conversion of aspartate to beta-alanine,28,34.5679012345679,0.345679012345679,0.22618503276939492
+Synthesis of quinolinate from tryptophan,27,33.33333333333333,0.3333333333333333,0.22222222222222224
+Threonine degradation,26,32.098765432098766,0.32098765432098764,0.21795458009449778
+Synthesis of serotonin from tryptophan,26,32.098765432098766,0.32098765432098764,0.21795458009449778
+Degradation of adenine to urate,24,29.629629629629626,0.2962962962962963,0.2085048010973937
+Glycochenodeoxycholate de novo synthesis and excretion,19,23.456790123456788,0.2345679012345679,0.1795458009449779
+Phenylalanine to tyrosine,18,22.22222222222222,0.2222222222222222,0.1728395061728395
+"Tyrosine de novo synthesis (minimal substrates with AA, minimal excretion)",18,22.22222222222222,0.2222222222222222,0.1728395061728395
+Degradation of guanine to urate,17,20.98765432098765,0.20987654320987653,0.16582837982014934
+Cerotic acid (complete oxidation),16,19.753086419753085,0.19753086419753085,0.15851242188690748
+Nervonic acid (complete oxidation),16,19.753086419753085,0.19753086419753085,0.15851242188690748
+"6Z,9Z,12Z,15Z,18Z,21Z-THA (complete oxidation)",16,19.753086419753085,0.19753086419753085,0.15851242188690748
+Ximenic acid (complete oxidation),16,19.753086419753085,0.19753086419753085,0.15851242188690748
+"6Z,9Z,12Z,15Z,18Z-TPA (complete oxidation)",16,19.753086419753085,0.19753086419753085,0.15851242188690748
+Lignocerate (complete oxidation),16,19.753086419753085,0.19753086419753085,0.15851242188690748
+"9Z,12Z,15Z,18Z,21Z-TPA (complete oxidation)",16,19.753086419753085,0.19753086419753085,0.15851242188690748
+"Henicosanoic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"10Z-heptadecenoic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"Nonadecylic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"9-heptadecylenic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"Margaric acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+NH3 import and degradation,15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"Pentadecylic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"Tridecylic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+Degradation of uracil,15,18.51851851851852,0.18518518518518517,0.15089163237311387
+"Tricosanoic acid de novo synthesis (minimal substrates, physiological excretion)",15,18.51851851851852,0.18518518518518517,0.15089163237311387
+Histidine degradation,13,16.049382716049383,0.16049382716049382,0.13473555860387135
+Phenylalanine degradation,13,16.049382716049383,0.16049382716049382,0.13473555860387135
+Carnosine synthesis from beta-alanine and histidine,13,16.049382716049383,0.16049382716049382,0.13473555860387135
+Conversion of histidine to glutamate,13,16.049382716049383,0.16049382716049382,0.13473555860387135
+Urea from alanine,12,14.814814814814813,0.14814814814814814,0.1262002743484225
+"Heme de novo synthesis (minimal substrates, physiological excretion)",12,14.814814814814813,0.14814814814814814,0.1262002743484225
+Urea from glutamine,12,14.814814814814813,0.14814814814814814,0.1262002743484225
+Gluconeogenesis from Alanine and fatty acid,8,9.876543209876543,0.09876543209876543,0.08901082152110958
+Reactive oxygen species detoxification (H2O2 to H2O),8,9.876543209876543,0.09876543209876543,0.08901082152110958
+Starch degradation,7,8.641975308641975,0.08641975308641975,0.078951379362902
+"6Z,9Z,12Z,15Z,18Z-TPA de novo synthesis (minimal substrates, physiological excretion)",6,7.4074074074074066,0.07407407407407407,0.06858710562414266
+Tricosanoic acid (complete oxidation),5,6.172839506172839,0.06172839506172839,0.057918000304831574
+Degradation of cytosine,5,6.172839506172839,0.06172839506172839,0.057918000304831574
+"Taurocholate de novo synthesis and excretion (minimal substrates, physiological excretion)",4,4.938271604938271,0.04938271604938271,0.046944063404968754
+"Glutamine de novo synthesis (minimal substrates, minimal excretion)",3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+"Glutamate de novo synthesis (minimal substrates, minimal excretion)",3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+Tyrosine to dopamine,3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+Synthesis of cysteine from cystine,3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+"Glycocholate de novo synthesis and excretion (minimal substrates, physiological excretion)",3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+"Alanine de novo synthesis (minimal substrates, minimal excretion)",3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+"Asparagine de novo synthesis (minimal substrates, minimal excretion)",3,3.7037037037037033,0.037037037037037035,0.03566529492455418
+"SM de novo synthesis (physiological substrates, physiological excretion)",2,2.4691358024691357,0.024691358024691357,0.024081694863587865
+"beta-Alanine de novo synthesis (minimal substrates, minimal excretion)",2,2.4691358024691357,0.024691358024691357,0.024081694863587865
+"PE de novo synthesis (physiological substrates, physiological excretion)",2,2.4691358024691357,0.024691358024691357,0.024081694863587865
+"Ceramide de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"Lactosylceramide de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+Homocysteine degradation,1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"Cysteine de novo synthesis (minimal substrates and AA, minimal excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"Cardiolipin de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+PAPS degradation,1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"PS de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+Synthesis of glucocerebroside,1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"PI de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+Synthesis of globoside (link with globoside metabolism),1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"PC de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+Methionine degradation,1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"Triacylglycerol de novo synthesis (physiological substrates, physiological excretion)",1,1.2345679012345678,0.012345679012345678,0.012193263222069805
+"Cystine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+Conversion of lysine to L-2-aminoadipate,0,0.0,0.0,0.0
+"Isoleucine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+"gamma-Linolenate de novo synthesis (minimal substrates, physiological excretion)",0,0.0,0.0,0.0
+"Thioredoxin de novo synthesis (physiological substrates, physiological excretion)",0,0.0,0.0,0.0
+"Threonine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+Biosynthesis of Vitamin C (ascorbate),0,0.0,0.0,0.0
+"Homocysteine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+Gluconeogenesis from Glycerol,0,0.0,0.0,0.0
+"Bilirubin conjugation (minimal substrates, physiological excretion)",0,0.0,0.0,0.0
+Tyrosine to adrenaline,0,0.0,0.0,0.0
+"Methionine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+"Tryptophan de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+"Linoleate de novo synthesis (minimal substrates, physiological excretion)",0,0.0,0.0,0.0
+Tryptophan degradation,0,0.0,0.0,0.0
+"Linolenate de novo synthesis (minimal substrates, physiological excretion)",0,0.0,0.0,0.0
+"Lysine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+"Histidine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+"Valine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+Synthesis of bilirubin,0,0.0,0.0,0.0
+"Tyrosine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+Phenylalanine to phenylacetyl-L-glutaminate,0,0.0,0.0,0.0
+ATP generation from ions,0,0.0,0.0,0.0
+"Cysteine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+Synthesis of acetone,0,0.0,0.0,0.0
+"Phenylalanine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
+"Leucine de novo synthesis (minimal substrates, minimal excretion)",0,0.0,0.0,0.0
